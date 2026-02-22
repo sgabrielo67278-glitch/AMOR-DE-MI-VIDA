@@ -1,0 +1,19 @@
+body{
+  margin:0; min-height:100vh;
+  background: linear-gradient(#020024,#150050,#000);
+  color:#fff; font-family: system-ui;
+  display:flex; align-items:center; justify-content:center;
+}
+.wrap{
+  width:92%; max-width:420px; text-align:center;
+  background: rgba(255,255,255,.06);
+  border-radius:22px; padding:18px;
+}
+.grid{
+  display:grid; grid-template-columns: 1fr 1fr; gap:10px; margin:10px 0 16px;
+}
+button, .back{
+  padding:12px; border:none; border-radius:14px;
+  background:#ff4d6d; color:#fff; text-decoration:none;
+}
+.back{ display:block; }

@@ -1,0 +1,41 @@
+body{
+  margin:0; min-height:100vh;
+  background: linear-gradient(#020024,#150050,#000);
+  color:#fff; font-family: system-ui;
+  display:flex; align-items:center; justify-content:center;
+}
+.wrap{
+  width:92%; max-width:420px; text-align:center;
+  background: rgba(255,255,255,.06);
+  border-radius:22px; padding:18px;
+}
+img{
+  width:100%; border-radius:16px; margin:10px 0;
+  aspect-ratio: 3/4; object-fit: cover;
+}
+button, .back{
+  display:block; width:100%; margin-top:10px;
+  padding:12px; border:none; border-radius:999px;
+  background:#ff4d6d; color:#fff; text-decoration:none;
+}
+.music-btn{
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  z-index: 999;
+  width: 44px;      
+  height: 44px;
+  padding: 0;      
+  border-radius: 50%;
+  border: none;
+  background: #ff4d6d;
+  color: white;
+  font-size: 18px;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,.35);
+}
+
+button.music-btn{
+  width: 44px !important;
+}
